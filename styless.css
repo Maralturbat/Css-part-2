@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    background-color: #f8f9fa;
+    font-family: "Roboto", sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(./images/background.jpg);
+}
+
+.container {
+    width: 700px;
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.card {
+    width: 230px;
+    height: 300px;
+    background-color: white;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-position: center;
+    background-size: cover;
+}
+
+.card:nth-child(1) {
+    background-image: url(./images/gryffindor.jpg);
+}
+
+.card:nth-child(2) {
+    background-image: url(./images/slytherin.jpg);
+}
+
+.card:nth-child(3) {
+    background-image: url(./images/ravenclaw.jpg);
+}
+
+.card:nth-child(4) {
+    background-image: url(./images/hufflepuff.jpg);
+}
+
+.question {
+    margin: 0;
+    font-size: 18px;
+    text-shadow: 1px 1px 2px gray;
+}
+
+.answer {
+    font-size: 15px;
+    font-weight: 500;
+    opacity: 0;
+    transition: 1s ease all;
+}
+
+label {
+    font-size: 15px;
+    color: rgb(63, 62, 62);
+    font-weight: 600;
+    cursor: pointer;
+    align-self: flex-end;
+}
+
+label:hover {
+    transform: scale(1.1);
+}
+
+label:active {
+    opacity: 0.6;
+}
+
+input [type="checkbox"] :checked ~ .content .answer {
+    opacity: 1;
+}
